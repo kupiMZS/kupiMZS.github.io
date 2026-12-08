@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kabbo Sarker – Full-stack software engineer</title>
+<meta name="description" content="Kabbo Sarker is a full-stack engineer from Dhaka who ships React, Node.js, .NET, Flutter and AWS projects with tests and CI/CD. Open to software engineering internships.">
+<meta property="og:title" content="Kabbo Sarker – Full-stack software engineer">
+<meta property="og:description" content="Four deployed apps, 280+ automated tests, CI/CD on every project.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛠️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef2f6; --surface:#ffffff; --ink:#14213d; --muted:#4b5a72; --line:#cdd6e2;
+  --accent:#2f5bea; --accent-ink:#ffffff; --live:#12805f;
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0f1624; --surface:#172033; --ink:#e8edf6; --muted:#9aa9c2; --line:#2a3650; --accent:#7b9cff; --accent-ink:#0f1624; --live:#4fd1a5}
+}
+:root[data-theme="dark"]{--bg:#0f1624; --surface:#172033; --ink:#e8edf6; --muted:#9aa9c2; --line:#2a3650; --accent:#7b9cff; --accent-ink:#0f1624; --live:#4fd1a5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.5rem}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0}
+header.top a.logo{font:800 1.15rem var(--display);text-decoration:none}
+nav{display:flex;gap:1.25rem;align-items:center;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+#theme{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:.25rem .7rem;font:inherit;font-size:.85rem;cursor:pointer}
+
+.hero{padding:4.5rem 0 3rem}
+.status{display:inline-flex;gap:.55rem;align-items:center;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:.3rem .9rem;font-size:.9rem;color:var(--muted)}
+.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--live);flex:none}
+.hero h1{font:800 clamp(2.8rem,9vw,6rem)/.95 var(--display);letter-spacing:-.035em;margin:1.4rem 0 1.2rem}
+.hero p.lead{font-size:clamp(1.15rem,2.4vw,1.4rem);max-width:38rem;margin:0;color:var(--muted)}
+.hero p.lead b{color:var(--ink);font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:.5rem;font-weight:500;text-decoration:none;border:1px solid var(--ink)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn:hover{transform:translateY(-1px)}
+
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font:700 clamp(1.8rem,4vw,2.4rem)/1.1 var(--display);letter-spacing:-.02em;margin:0 0 .5rem}
+.sub{color:var(--muted);margin:0 0 2rem;max-width:36rem}
+
+/* Project ledger */
+.ledger{background:var(--surface);border:1px solid var(--line);border-radius:.75rem;overflow:hidden}
+details.row{border-top:1px solid var(--line)}
+details.row:first-child{border-top:0}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:.25rem 1rem;padding:1.25rem 1.4rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary:hover{background:color-mix(in srgb,var(--accent) 6%,transparent)}
+.name{font:700 1.3rem var(--display)}
+.one{grid-column:1;color:var(--muted);font-size:.98rem}
+.tag{grid-column:2;grid-row:1;display:inline-flex;gap:.45rem;align-items:center;font-size:.85rem;color:var(--muted);white-space:nowrap}
+.tag .chev{transition:transform .2s;display:inline-block}
+details[open] .tag .chev{transform:rotate(90deg)}
+.body{padding:0 1.4rem 1.4rem}
+.body ul{margin:.25rem 0 1rem;padding-left:1.2rem;max-width:44rem}
+.body li{margin:.35rem 0}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);border-radius:.35rem;padding:.1rem .55rem;font-size:.85rem;color:var(--muted);margin:0}
+.links{display:flex;gap:1.25rem;font-weight:500}
+.links a{color:var(--accent)}
+.links a:hover{text-decoration:none}
+
+/* Skills + timeline */
+dl.skills{display:grid;grid-template-columns:9rem 1fr;gap:.9rem 1.5rem;margin:0}
+dl.skills dt{font:700 1rem var(--display)}
+dl.skills dd{margin:0;color:var(--muted)}
+.tl{display:grid;gap:1.75rem}
+.tl h3{font:700 1.15rem var(--display);margin:0}
+.tl .when{color:var(--muted);font-size:.92rem}
+.tl p,.tl ul{margin:.35rem 0 0;max-width:42rem}
+.tl ul{padding-left:1.2rem}
+.contact{font:700 clamp(1.4rem,4vw,2.2rem)/1.2 var(--display);word-break:break-word}
+.contact a{text-decoration-thickness:2px;text-underline-offset:.2em}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+
+@media (max-width:40rem){
+  nav a.hide-s{display:none}
+  summary{grid-template-columns:1fr}
+  .tag{grid-column:1;grid-row:auto;margin-top:.25rem}
+  dl.skills{grid-template-columns:1fr;gap:.15rem}
+  dl.skills dd{margin-bottom:.8rem}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hero h1,.hero .lead,.hero .cta,.status{animation:rise .7s both}
+  .hero h1{animation-delay:.08s}.hero .lead{animation-delay:.18s}.hero .cta{animation-delay:.28s}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="#top">Kabbo Sarker</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a class="hide-s" href="#skills">Skills</a>
+      <a class="hide-s" href="#background">Background</a>
+      <a href="#contact">Contact</a>
+      <button id="theme" type="button" aria-label="Toggle colour theme">Theme</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <span class="status"><span class="dot" aria-hidden="true"></span>Open to software engineering internships</span>
+      <h1>I build and ship full-stack products.</h1>
+      <p class="lead">I’m Kabbo, a CSE graduate from MIST in Dhaka. I own features from <b>database schema to REST API to React UI</b>, and I test and deploy everything I build: four live apps, 280+ automated tests, CI/CD on every project.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work">See my projects</a>
+        <a class="btn" href="mailto:sarkarkabbo72@gmail.com">Email me</a>
+        <a class="btn" href="https://github.com/kupiMZS">GitHub</a>
+      </div>
+    </div>
+
+    <section id="work">
+      <h2>Projects</h2>
+      <p class="sub">Select a project to see what I built, the stack, and where to try it.</p>
+      <div class="ledger">
+
+        <details class="row" open>
+          <summary>
+            <span class="name">Trace</span>
+            <span class="tag"><span class="dot" aria-hidden="true"></span>Live <span class="chev" aria-hidden="true">›</span></span>
+            <span class="one">Production error-monitoring platform with a real-time dashboard</span>
+          </summary>
+          <div class="body">
+            <ul>
+              <li>React dashboard, Express/Mongoose REST API, and Socket.IO for live updates.</li>
+              <li>JWT auth in HTTP-only cookies, bcrypt, Helmet, CORS, and rate limiting.</li>
+              <li>Containerised with Docker Compose and deployed to Render.</li>
+              <li>121 passing tests (84 backend, 37 frontend) at 89% and 91% statement coverage.</li>
+            </ul>
+            <ul class="chips"><li>React</li><li>TypeScript</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Redis</li><li>Socket.IO</li><li>Docker</li></ul>
+            <div class="links"><a href="LIVE-DEMO-URL">Live demo</a><a href="https://github.com/kupiMZS/REPO-NAME">Source code</a></div>
+          </div>
+        </details>
+
+        <details class="row">
+          <summary>
+            <span class="name">QuickChat</span>
+            <span class="tag"><span class="dot" aria-hidden="true"></span>Live <span class="chev" aria-hidden="true">›</span></span>
+            <span class="one">Real-time chat on ASP.NET Core and Azure</span>
+          </summary>
+          <div class="body">
+            <ul>
+              <li>Layered .NET solution with Identity, JWT, SignalR WebSockets, and SQL Server.</li>
+              <li>Multi-stage Dockerfile and GitHub Actions pipeline that builds, tests, and publishes to Azure App Service.</li>
+              <li>Redis caching, health checks, and Bicep infrastructure-as-code.</li>
+            </ul>
+            <ul class="chips"><li>C#</li><li>ASP.NET Core</li><li>SignalR</li><li>SQL Server</li><li>Azure</li><li>Docker</li><li>GitHub Actions</li></ul>
+            <div class="links"><a href="LIVE-DEMO-URL">Live demo</a><a href="https://github.com/kupiMZS/REPO-NAME">Source code</a></div>
+          </div>
+        </details>
+
+        <details class="row">
+          <summary>
+            <span class="name">Swarnakar</span>
+            <span class="tag"><span class="dot" aria-hidden="true"></span>Live <span class="chev" aria-hidden="true">›</span></span>
+            <span class="one">Bengali-first jewellery market app with live gold and silver prices</span>
+          </summary>
+          <div class="body">
+            <ul>
+              <li>Flutter app using Riverpod state, GoRouter, and reactive Firestore streams for live pricing.</li>
+              <li>CI runs formatting, analysis, tests, and coverage gates, then builds Android and web.</li>
+              <li>Deployed to Firebase Hosting.</li>
+            </ul>
+            <ul class="chips"><li>Flutter</li><li>Dart</li><li>Firebase</li><li>Cloud Firestore</li><li>Riverpod</li><li>GitHub Actions</li></ul>
+            <div class="links"><a href="LIVE-DEMO-URL">Live demo</a><a href="https://github.com/kupiMZS/REPO-NAME">Source code</a></div>
+          </div>
+        </details>
+
+        <details class="row">
+          <summary>
+            <span class="name">Edumate</span>
+            <span class="tag"><span class="dot" aria-hidden="true"></span>500+ Play Store downloads <span class="chev" aria-hidden="true">›</span></span>
+            <span class="one">Education companion with AI tutoring, study planning, and messaging</span>
+          </summary>
+          <div class="body">
+            <ul>
+              <li>Flutter client with a FastAPI backend exposing 30+ REST endpoints.</li>
+              <li>Supabase Auth, Postgres, and Realtime.</li>
+              <li>Gemini and Vision APIs generate study content.</li>
+            </ul>
+            <ul class="chips"><li>Flutter</li><li>Dart</li><li>Python</li><li>FastAPI</li><li>Supabase</li><li>PostgreSQL</li><li>Gemini API</li></ul>
+            <div class="links"><a href="https://github.com/kupiMZS/REPO-NAME">Source code</a></div>
+          </div>
+        </details>
+
+        <details class="row">
+          <summary>
+            <span class="name">AWS serverless data pipeline</span>
+            <span class="tag">Deployed <span class="chev" aria-hidden="true">›</span></span>
+            <span class="one">Scheduled imports into DynamoDB and timestamped backups to S3</span>
+          </summary>
+          <div class="body">
+            <ul>
+              <li>One Lambda imports users from a REST API into DynamoDB; a second exports JSON backups to S3.</li>
+              <li>EventBridge Scheduler runs both, with IAM least privilege and CloudWatch monitoring.</li>
+            </ul>
+            <ul class="chips"><li>AWS Lambda</li><li>DynamoDB</li><li>S3</li><li>EventBridge</li><li>CloudWatch</li><li>IAM</li></ul>
+            <div class="links"><a href="https://github.com/kupiMZS/REPO-NAME">Source code</a></div>
+          </div>
+        </details>
+
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p class="sub">What I use day to day, and what I’ve shipped with it.</p>
+      <dl class="skills">
+        <dt>Frontend</dt><dd>React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Flutter, Dart. Familiar with Next.js.</dd>
+        <dt>Backend</dt><dd>Node.js, Express, REST APIs, JWT auth, Socket.IO, ASP.NET Core, FastAPI, Python.</dd>
+        <dt>Databases</dt><dd>MongoDB, PostgreSQL, SQL Server, Firebase Firestore, Supabase, DynamoDB.</dd>
+        <dt>DevOps and cloud</dt><dd>Docker, Docker Compose, GitHub Actions, Git, Linux, AWS (Lambda, DynamoDB, S3, CloudWatch), Azure.</dd>
+        <dt>Testing</dt><dd>Jest, Vitest, Supertest, xUnit, Flutter Test. 280+ automated tests, run in CI.</dd>
+      </dl>
+    </section>
+
+    <section id="background">
+      <h2>Background</h2>
+      <p class="sub">Work, study, and the things I do outside the editor.</p>
+      <div class="tl">
+        <div>
+          <h3>Operations and Automation Trainee, Business Automation Ltd.</h3>
+          <div class="when">2025 · Dhaka</div>
+          <p>Automated repetitive operational tasks with Python and Bash. Worked with cross-functional teams of 10+ people and fixed issues through root-cause analysis.</p>
+        </div>
+        <div>
+          <h3>B.Sc. in Computer Science and Engineering, MIST</h3>
+          <div class="when">Expected 2026 · CGPA 3.30 / 4.00</div>
+          <p>HSC 5.00 / 5.00 and SSC 5.00 / 5.00.</p>
+        </div>
+        <div>
+          <h3>Certifications</h3>
+          <ul>
+            <li>DevOps Industrial Training: Docker, Kubernetes, Jenkins, CI/CD (2025)</li>
+            <li>Containerization and Orchestration (2025)</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Beyond code</h3>
+          <p>BEAR Summit 2026 (CES Top 10). Member of the MIST Innovation Club and the MIST Debating Society, which is where I learned to explain technical decisions clearly. I speak Bengali natively and English professionally.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Let’s work together</h2>
+      <p class="sub">I’m looking for a software engineering internship where I can contribute to a real product and grow into a long-term role.</p>
+      <p class="contact"><a href="mailto:sarkarkabbo72@gmail.com">sarkarkabbo72@gmail.com</a></p>
+      <div class="cta">
+        <a class="btn" href="https://linkedin.com/in/kabbo-sarker">LinkedIn</a>
+        <a class="btn" href="https://github.com/kupiMZS">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="yr">2026</span> Kabbo Sarker. Dhaka, Bangladesh.</footer>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('theme');
+  try{var saved=localStorage.getItem('theme'); if(saved) root.setAttribute('data-theme',saved);}catch(e){}
+  btn.addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')==='dark' ||
+      (!root.getAttribute('data-theme') && matchMedia('(prefers-color-scheme: dark)').matches);
+    var next=dark?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next);}catch(e){}
+  });
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
